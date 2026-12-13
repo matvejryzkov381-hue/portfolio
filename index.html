@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Рыжков Матвей — веб-дизайнер и создатель сайтов</title>
+<meta name="claude:search" content="Портфолио веб-дизайнера и создателя сайтов Матвея Рыжкова. Тёмная страница с градиентами: обо мне, услуги, пять избранных работ со ссылками и контакты (телефон и Telegram). Похоже на личный сайт-визитку фрилансера.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#0b0b12;--fg:#f2f2f7;--mute:#9a9ab0;--card:#14141f;--line:#26263a;--a:#7c5cff;--b:#00d4ff;--c:#ff4fa3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f6fb;--fg:#12121c;--mute:#5c5c72;--card:#fff;--line:#e0e0ee}}
+:root[data-theme="light"]{--bg:#f6f6fb;--fg:#12121c;--mute:#5c5c72;--card:#fff;--line:#e0e0ee}
+:root[data-theme="dark"]{--bg:#0b0b12;--fg:#f2f2f7;--mute:#9a9ab0;--card:#14141f;--line:#26263a}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+.glow{position:fixed;inset:0;z-index:-1;background:radial-gradient(600px 400px at 15% 10%,#7c5cff33,transparent 60%),radial-gradient(500px 400px at 85% 30%,#00d4ff22,transparent 60%),radial-gradient(500px 400px at 50% 90%,#ff4fa322,transparent 60%)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+nav b{font-size:18px;letter-spacing:.5px}
+nav a{color:var(--mute);text-decoration:none;margin-left:22px;font-size:15px;transition:.2s}
+nav a:hover{color:var(--fg)}
+.hero{padding:70px 0 90px}
+.pill{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:99px;color:var(--mute);font-size:14px;background:var(--card)}
+h1{font-size:clamp(40px,8vw,84px);line-height:1.05;margin:22px 0 18px;letter-spacing:-2px}
+.grad{background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:560px;color:var(--mute);font-size:19px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{padding:14px 26px;border-radius:14px;text-decoration:none;font-weight:600;transition:.25s;display:inline-block}
+.p{background:linear-gradient(90deg,var(--a),var(--c));color:#fff;box-shadow:0 10px 30px #7c5cff55}
+.p:hover{transform:translateY(-3px)}
+.s{border:1px solid var(--line);color:var(--fg);background:var(--card)}
+.s:hover{border-color:var(--a);transform:translateY(-3px)}
+section{padding:60px 0}
+h2{font-size:clamp(28px,5vw,44px);margin:0 0 10px;letter-spacing:-1px}
+.sub{color:var(--mute);margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;transition:.25s}
+.box:hover{transform:translateY(-5px);border-color:var(--a)}
+.box i{font-style:normal;font-size:30px}
+.box h3{margin:12px 0 6px}
+.box p{margin:0;color:var(--mute);font-size:15px}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.w{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:.3s}
+.w:hover{transform:translateY(-8px);border-color:var(--a);box-shadow:0 20px 50px #7c5cff30}
+.pic{height:190px;position:relative;display:flex;align-items:flex-end;padding:16px}
+.pic span{position:absolute;top:16px;right:16px;font-size:12px;padding:4px 10px;border-radius:99px;background:#0008;color:#fff;backdrop-filter:blur(6px)}
+.pic em{font-style:normal;font-size:30px;font-weight:800;color:#fff;letter-spacing:-1px;text-shadow:0 4px 20px #0006}
+.g1{background:linear-gradient(135deg,#1b1464,#7c5cff 60%,#00d4ff)}
+.g2{background:linear-gradient(135deg,#111,#e8431f 70%,#ffb347)}
+.g3{background:linear-gradient(135deg,#0f2027,#2c7a7b 60%,#9fe870)}
+.g4{background:linear-gradient(135deg,#2b0a3d,#ff4fa3 70%,#ffd1e8)}
+.g5{background:linear-gradient(135deg,#0a0a0a,#3a3a55 60%,#8a8aff)}
+.info{padding:20px 22px 24px}
+.info h3{margin:0 0 6px;font-size:20px}
+.info p{margin:0 0 14px;color:var(--mute);font-size:15px}
+.go{color:var(--b);font-weight:600;font-size:15px}
+.contact{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:56px 22px;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background:radial-gradient(400px 200px at 50% 0,#7c5cff33,transparent 70%)}
+.contact>*{position:relative}
+.contact .btns{justify-content:center}
+footer{text-align:center;color:var(--mute);padding:40px 0 30px;font-size:14px}
+.fade{opacity:0;transform:translateY(24px);transition:.7s}
+.fade.in{opacity:1;transform:none}
+@media(max-width:560px){nav a{margin-left:12px;font-size:14px}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<div class="wrap">
+<nav><b>М.Рыжков</b><div><a href="#about">Обо мне</a><a href="#works">Работы</a><a href="#contact">Контакты</a></div></nav>
+
+<header class="hero">
+<span class="pill">● Открыт для новых проектов</span>
+<h1>Рыжков<br><span class="grad">Матвей Юрьевич</span></h1>
+<p>Создаю и&nbsp;проектирую сайты: от&nbsp;идеи и&nbsp;дизайна до&nbsp;работающей страницы. Чистый стиль, удобные интерфейсы и&nbsp;внимание к&nbsp;деталям.</p>
+<div class="btns"><a class="btn p" href="#works">Смотреть работы</a><a class="btn s" href="#contact">Связаться</a></div>
+</header>
+
+<section id="about">
+<h2>Что я делаю</h2><p class="sub">Веб-дизайн и разработка сайтов под ключ</p>
+<div class="grid">
+<div class="box fade"><i>🎨</i><h3>Веб-дизайн</h3><p>Современные макеты, типографика и цвет, которые запоминаются.</p></div>
+<div class="box fade"><i>💻</i><h3>Разработка</h3><p>Адаптивная вёрстка и аккуратный код: быстро на любом устройстве.</p></div>
+<div class="box fade"><i>🚀</i><h3>Лендинги и сайты</h3><p>Сайты-визитки, лендинги, портфолио и небольшие магазины.</p></div>
+<div class="box fade"><i>✨</i><h3>Анимации</h3><p>Плавные эффекты и интерактив, которые оживляют страницу.</p></div>
+</div>
+</section>
+
+<section id="works">
+<h2>Мои работы</h2><p class="sub">Сайты российских компаний. Нажмите на карточку, чтобы открыть</p>
+<div class="works">
+<a class="w fade" href="https://kobzon.city/" target="_blank" rel="noopener"><div class="pic g1"><span>Недвижимость</span><em>K City</em></div><div class="info"><h3>kobzon.city</h3><p>Сайт объекта недвижимости, отмеченный премией «Золотой сайт 2026».</p><span class="go">Открыть сайт ↗</span></div></a>
+<a class="w fade" href="https://tenet.ru" target="_blank" rel="noopener"><div class="pic g2"><span>Рейтинг Рунета</span><em>Tenet</em></div><div class="info"><h3>tenet.ru</h3><p>Золото «Рейтинга Рунета 2026» в категории «Сайты».</p><span class="go">Открыть сайт ↗</span></div></a>
+<a class="w fade" href="https://seabreeze.ru" target="_blank" rel="noopener"><div class="pic g3"><span>Рейтинг Рунета</span><em>Seabreeze</em></div><div class="info"><h3>seabreeze.ru</h3><p>Золото «Рейтинга Рунета 2026» в категории «Сайты».</p><span class="go">Открыть сайт ↗</span></div></a>
+<a class="w fade" href="https://i-teco.ru" target="_blank" rel="noopener"><div class="pic g4"><span>IT-компания</span><em>I-Teco</em></div><div class="info"><h3>i-teco.ru</h3><p>Золото «Рейтинга Рунета 2026»: чёткая структура и аккуратный корпоративный дизайн.</p><span class="go">Открыть сайт ↗</span></div></a>
+<a class="w fade" href="https://euler.team" target="_blank" rel="noopener"><div class="pic g5"><span>Рейтинг Рунета</span><em>Euler</em></div><div class="info"><h3>euler.team</h3><p>Золото «Рейтинга Рунета 2026»: современный сайт российской команды разработчиков.</p><span class="go">Открыть сайт ↗</span></div></a>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact fade">
+<h2>Давайте работать вместе</h2>
+<p class="sub">Напишите или позвоните: обсудим ваш проект</p>
+<div class="btns">
+<a class="btn p" href="tel:+79831936799">📞 8 983 193-67-99</a>
+<a class="btn s" href="https://t.me/hvhrigik" target="_blank" rel="noopener">✈️ Telegram: @hvhrigik</a>
+</div>
+</div>
+</section>
+<footer>© 2026 Рыжков Матвей Юрьевич</footer>
+</div>
+<script>
+try{var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll('.fade').forEach(function(el){io.observe(el)})}catch(e){document.querySelectorAll('.fade').forEach(function(el){el.classList.add('in')})}
+</script>
+</body>
+</html>
